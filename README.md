@@ -1,6 +1,6 @@
 # Telecom churn | Who should a retention team contact?
 
-[Open in Colab](https://colab.research.google.com/github/Udayparimi/customer-churn-prediction/blob/codex/analytics-evaluation/Customer_Churn_Prediction.ipynb) · [View notebook](Customer_Churn_Prediction.ipynb)
+[Open in Colab](https://colab.research.google.com/github/Udayparimi/customer-churn-prediction/blob/main/Customer_Churn_Prediction.ipynb) · [View notebook](Customer_Churn_Prediction.ipynb)
 
 Compare logistic regression, random forest and XGBoost on the same unseen customers. Then estimate how many churners a team could reach if it could contact only 5%, 10% or 20% of accounts.
 
