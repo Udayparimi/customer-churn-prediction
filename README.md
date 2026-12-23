@@ -17,3 +17,7 @@ A lift of 2 means the contacted group has twice the churn rate of the full test 
 The notebook drops incomplete records, reserves a stratified 20% test sample and learns scaling and categories on training rows only. Earlier results used a different preprocessing procedure. Run the revised analysis for comparable scores.
 
 `churn_kpis.csv` and `churn_by_segment.csv` summarize the test set. Keep `churn_holdout.csv` local because it contains customer-level data.
+
+## Check the analysis
+
+After installing the dependencies, run `python test_evaluation.py`. It trains all three classifiers on synthetic data and verifies that exports contain only held-out accounts.
