@@ -26,7 +26,8 @@ def test_outreach():
             scope = {}
             for cell in code[1:]:
                 exec(cell, scope)
-            held = pd.read_csv("churn_holdout.csv")
+            assert not Path("churn_holdout.csv").exists()
+            held = scope["df_full"]
             assert len(held) == 40 and set(held.customerID) == set(scope["y_test"].index)
             assert held.Churn_Prob.is_monotonic_decreasing
             assert pd.read_csv("outreach.csv").Contacts.tolist() == [2, 4, 8, 20, 40]
